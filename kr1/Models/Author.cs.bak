@@ -1,0 +1,22 @@
+namespace LibraryApp.Models;
+
+/// <summary>
+/// Сущность "Автор"
+/// Один автор может написать много книг (связь один-ко-многим с Book)
+/// </summary>
+public class Author
+{
+    public int Id { get; set; }
+    public string FirstName { get; set; } = string.Empty;
+    public string LastName { get; set; } = string.Empty;
+    public DateTime? BirthDate { get; set; }
+    public string? Country { get; set; }
+
+    // Навигационное свойство: коллекция книг этого автора
+    public ICollection<Book> Books { get; set; } = new List<Book>();
+
+    // Вычисляемое свойство для отображения полного имени в UI
+    public string FullName => $"{FirstName} {LastName}";
+
+    public override string ToString() => FullName;
+}

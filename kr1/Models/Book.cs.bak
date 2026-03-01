@@ -1,0 +1,24 @@
+namespace LibraryApp.Models;
+
+/// <summary>
+/// Сущность "Книга"
+/// Книга принадлежит одному автору и одному жанру (внешние ключи AuthorId, GenreId)
+/// </summary>
+public class Book
+{
+    public int Id { get; set; }
+    public string Title { get; set; } = string.Empty;
+    public int PublishYear { get; set; }
+    public string ISBN { get; set; } = string.Empty;
+    public int QuantityInStock { get; set; }
+
+    // Внешний ключ на Author
+    public int AuthorId { get; set; }
+    // Навигационное свойство
+    public Author Author { get; set; } = null!;
+
+    // Внешний ключ на Genre
+    public int GenreId { get; set; }
+    // Навигационное свойство
+    public Genre Genre { get; set; } = null!;
+}

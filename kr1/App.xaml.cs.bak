@@ -1,0 +1,22 @@
+using System.Windows;
+
+namespace LibraryApp;
+
+/// <summary>
+/// Точка входа приложения WPF
+/// </summary>
+public partial class App : Application
+{
+    protected override void OnStartup(StartupEventArgs e)
+    {
+        base.OnStartup(e);
+
+        // Глобальный обработчик необработанных исключений
+        DispatcherUnhandledException += (s, ex) =>
+        {
+            MessageBox.Show($"Неожиданная ошибка:\n{ex.Exception.Message}",
+                "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error);
+            ex.Handled = true;
+        };
+    }
+}

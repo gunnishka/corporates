@@ -1,0 +1,237 @@
+using LibraryApp.Data;
+using LibraryApp.Models;
+using LibraryApp.Views;
+using Microsoft.EntityFrameworkCore;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Input;
+
+namespace LibraryApp;
+
+/// <summary>
+/// Главное окно приложения.
+/// Содержит:
+///   - DataGrid со списком книг
+///   - Панель фильтрации (по названию, автору, жанру)
+///   - Кнопки CRUD (добавить, редактировать, удалить)
+///   - Меню для открытия справочников авторов и жанров
+/// </summary>
+public partial class MainWindow : Window
+{
+    private LibraryContext _context;
+
+    public MainWindow()
+    {
+        InitializeComponent();
+
+        _context = new LibraryContext();
+
+        // Создаём/обновляем схему базы данных при первом запуске
+        // EnsureCreated() создаёт БД если она не существует
+        // В реальном проекте лучше использовать Migrate() для поддержки миграций
+        _context.Database.EnsureCreated();
+
+        LoadFilters();
+        LoadBooks();
+    }
+
+    /// <summary>
+    /// Загружает списки авторов и жанров в комбобоксы фильтров.
+    /// Добавляет пустой элемент "Все" в начало каждого списка.
+    /// </summary>
+    private void LoadFilters()
+    {
+        // Загружаем авторов для фильтра
+        var authors = new List<Author?> { null }; // null = "Все авторы"
+        authors.AddRange(_context.Authors.OrderBy(a => a.LastName).ToList());
+        AuthorFilter.ItemsSource = authors;
+        AuthorFilter.SelectedIndex = 0;
+
+        // Загружаем жанры для фильтра
+        var genres = new List<Genre?> { null }; // null = "Все жанры"
+        genres.AddRange(_context.Genres.OrderBy(g => g.Name).ToList());
+        GenreFilter.ItemsSource = genres;
+        GenreFilter.SelectedIndex = 0;
+    }
+
+    /// <summary>
+    /// Основной метод загрузки книг.
+    /// Применяет фильтры: поиск по названию, фильтр по автору и жанру.
+    /// Использует eager loading (.Include) для загрузки связанных сущностей.
+    /// </summary>
+    private void LoadBooks()
+    {
+        // Базовый запрос с включением связанных данных (Eager Loading)
+        var query = _context.Books
+            .Include(b => b.Author)   // JOIN с таблицей Authors
+            .Include(b => b.Genre)    // JOIN с таблицей Genres
+            .AsQueryable();
+
+        // === Фильтр по тексту (поиск по названию) ===
+        var searchText = SearchBox.Text.Trim();
+        if (!string.IsNullOrEmpty(searchText))
+        {
+            query = query.Where(b =>
+                b.Title.ToLower().Contains(searchText.ToLower()));
+        }
+
+        // === Фильтр по автору ===
+        if (AuthorFilter.SelectedItem is Author selectedAuthor)
+        {
+            query = query.Where(b => b.AuthorId == selectedAuthor.Id);
+        }
+
+        // === Фильтр по жанру ===
+        if (GenreFilter.SelectedItem is Genre selectedGenre)
+        {
+            query = query.Where(b => b.GenreId == selectedGenre.Id);
+        }
+
+        // Выполняем запрос и привязываем результат к DataGrid
+        var books = query.OrderBy(b => b.Title).ToList();
+        BooksGrid.ItemsSource = books;
+
+        // Обновляем строку статуса
+        UpdateStatus(books);
+    }
+
+    /// <summary>
+    /// Обновляет строку статуса: количество книг и количество с нулевым остатком
+    /// </summary>
+    private void UpdateStatus(List<Book> books)
+    {
+        StatusText.Text = $"Книг найдено: {books.Count}";
+        int zeroStock = books.Count(b => b.QuantityInStock == 0);
+        ZeroStockText.Text = zeroStock > 0
+            ? $"⚠ Нет в наличии: {zeroStock} (выделены красным)"
+            : "✓ Все книги в наличии";
+    }
+
+    // ===== Обработчики фильтров =====
+    private void Filter_Changed(object sender, EventArgs e) => LoadBooks();
+
+    private void ResetFilters_Click(object sender, RoutedEventArgs e)
+    {
+        SearchBox.Text = "";
+        AuthorFilter.SelectedIndex = 0;
+        GenreFilter.SelectedIndex = 0;
+        LoadBooks();
+    }
+
+    // ===== CRUD операции =====
+
+    /// <summary>
+    /// Добавление новой книги — открывает окно BookEditWindow в режиме "новая".
+    /// После сохранения перезагружает список книг и фильтры (мог добавиться новый автор/жанр).
+    /// </summary>
+    private void AddBook_Click(object sender, RoutedEventArgs e)
+    {
+        // Пересоздаём контекст чтобы получить актуальные данные
+        _context.Dispose();
+        _context = new LibraryContext();
+
+        var window = new BookEditWindow(null) { Owner = this };
+        if (window.ShowDialog() == true)
+        {
+            // Перезагружаем всё после добавления
+            _context.Dispose();
+            _context = new LibraryContext();
+            LoadFilters();
+            LoadBooks();
+        }
+    }
+
+    /// <summary>
+    /// Редактирование выбранной книги — открывает BookEditWindow с данными книги.
+    /// </summary>
+    private void EditBook_Click(object sender, RoutedEventArgs e)
+    {
+        if (BooksGrid.SelectedItem is not Book selected)
+        {
+            MessageBox.Show("Выберите книгу для редактирования.", "Внимание",
+                MessageBoxButton.OK, MessageBoxImage.Information);
+            return;
+        }
+
+        _context.Dispose();
+        _context = new LibraryContext();
+
+        var window = new BookEditWindow(selected) { Owner = this };
+        if (window.ShowDialog() == true)
+        {
+            _context.Dispose();
+            _context = new LibraryContext();
+            LoadFilters();
+            LoadBooks();
+        }
+    }
+
+    /// <summary>
+    /// Удаление выбранной книги с подтверждением.
+    /// </summary>
+    private void DeleteBook_Click(object sender, RoutedEventArgs e)
+    {
+        if (BooksGrid.SelectedItem is not Book selected)
+        {
+            MessageBox.Show("Выберите книгу для удаления.", "Внимание",
+                MessageBoxButton.OK, MessageBoxImage.Information);
+            return;
+        }
+
+        var result = MessageBox.Show(
+            $"Удалить книгу «{selected.Title}»?",
+            "Подтверждение удаления",
+            MessageBoxButton.YesNo, MessageBoxImage.Question);
+
+        if (result == MessageBoxResult.Yes)
+        {
+            _context.Dispose();
+            _context = new LibraryContext();
+            var book = _context.Books.Find(selected.Id);
+            if (book != null)
+            {
+                _context.Books.Remove(book);
+                _context.SaveChanges();
+                LoadBooks();
+            }
+        }
+    }
+
+    /// <summary>
+    /// Двойной клик по строке DataGrid — открывает редактирование
+    /// </summary>
+    private void BooksGrid_DoubleClick(object sender, MouseButtonEventArgs e)
+    {
+        if (BooksGrid.SelectedItem is Book)
+            EditBook_Click(sender, e);
+    }
+
+    // ===== Меню справочников =====
+
+    private void OpenAuthors_Click(object sender, RoutedEventArgs e)
+    {
+        var window = new AuthorsWindow { Owner = this };
+        window.ShowDialog();
+        // После закрытия справочника — обновляем фильтры и список
+        _context.Dispose();
+        _context = new LibraryContext();
+        LoadFilters();
+        LoadBooks();
+    }
+
+    private void OpenGenres_Click(object sender, RoutedEventArgs e)
+    {
+        var window = new GenresWindow { Owner = this };
+        window.ShowDialog();
+        _context.Dispose();
+        _context = new LibraryContext();
+        LoadFilters();
+        LoadBooks();
+    }
+
+    protected override void OnClosed(EventArgs e)
+    {
+        _context.Dispose();
+        base.OnClosed(e);
+    }
+}
