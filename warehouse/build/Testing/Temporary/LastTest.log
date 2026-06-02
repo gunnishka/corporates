@@ -1,0 +1,897 @@
+Start testing: Jun 02 12:12 RTZ 2 (зима)
+----------------------------------------------------------
+1/33 Testing: ScenariosTest.full_cycle
+1/33 Test: ScenariosTest.full_cycle
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=ScenariosTest.full_cycle" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"ScenariosTest.full_cycle" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ScenariosTest.full_cycle
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenariosTest
+[ RUN      ] ScenariosTest.full_cycle
+Товар добавлен.
+Товар изменён.
+Приход оформлен. Новое количество: 25
+Расход оформлен. Новое количество: 15
+Товар удалён.
+[       OK ] ScenariosTest.full_cycle (0 ms)
+[----------] 1 test from ScenariosTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"ScenariosTest.full_cycle" end time: Jun 02 12:12 RTZ 2 (зима)
+"ScenariosTest.full_cycle" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/33 Testing: ScenariosTest.incoming_outgoing
+2/33 Test: ScenariosTest.incoming_outgoing
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=ScenariosTest.incoming_outgoing" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"ScenariosTest.incoming_outgoing" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ScenariosTest.incoming_outgoing
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenariosTest
+[ RUN      ] ScenariosTest.incoming_outgoing
+Товар добавлен.
+Приход оформлен. Новое количество: 8
+Расход оформлен. Новое количество: 4
+Недостаточно товара на складе. Доступно: 4
+[       OK ] ScenariosTest.incoming_outgoing (0 ms)
+[----------] 1 test from ScenariosTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ScenariosTest.incoming_outgoing" end time: Jun 02 12:12 RTZ 2 (зима)
+"ScenariosTest.incoming_outgoing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/33 Testing: ScenariosTest.order_check
+3/33 Test: ScenariosTest.order_check
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=ScenariosTest.order_check" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"ScenariosTest.order_check" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ScenariosTest.order_check
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenariosTest
+[ RUN      ] ScenariosTest.order_check
+Товар добавлен.
+Расход оформлен. Новое количество: 0
+Недостаточно товара на складе. Доступно: 0
+[       OK ] ScenariosTest.order_check (0 ms)
+[----------] 1 test from ScenariosTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ScenariosTest.order_check" end time: Jun 02 12:12 RTZ 2 (зима)
+"ScenariosTest.order_check" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/33 Testing: ScenariosTest.save_load
+4/33 Test: ScenariosTest.save_load
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=ScenariosTest.save_load" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"ScenariosTest.save_load" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ScenariosTest.save_load
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenariosTest
+[ RUN      ] ScenariosTest.save_load
+Товар добавлен.
+Данные успешно загружены.
+[       OK ] ScenariosTest.save_load (5 ms)
+[----------] 1 test from ScenariosTest (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"ScenariosTest.save_load" end time: Jun 02 12:12 RTZ 2 (зима)
+"ScenariosTest.save_load" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/33 Testing: ScenariosTest.search
+5/33 Test: ScenariosTest.search
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=ScenariosTest.search" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"ScenariosTest.search" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ScenariosTest.search
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScenariosTest
+[ RUN      ] ScenariosTest.search
+Товар добавлен.
+[       OK ] ScenariosTest.search (20 ms)
+[----------] 1 test from ScenariosTest (20 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (20 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"ScenariosTest.search" end time: Jun 02 12:12 RTZ 2 (зима)
+"ScenariosTest.search" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/33 Testing: WarehouseTest.AddProduct
+6/33 Test: WarehouseTest.AddProduct
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=WarehouseTest.AddProduct" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"WarehouseTest.AddProduct" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = WarehouseTest.AddProduct
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WarehouseTest
+[ RUN      ] WarehouseTest.AddProduct
+Товар добавлен.
+[       OK ] WarehouseTest.AddProduct (0 ms)
+[----------] 1 test from WarehouseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"WarehouseTest.AddProduct" end time: Jun 02 12:12 RTZ 2 (зима)
+"WarehouseTest.AddProduct" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/33 Testing: WarehouseTest.AddDuplicateProduct
+7/33 Test: WarehouseTest.AddDuplicateProduct
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=WarehouseTest.AddDuplicateProduct" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"WarehouseTest.AddDuplicateProduct" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = WarehouseTest.AddDuplicateProduct
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WarehouseTest
+[ RUN      ] WarehouseTest.AddDuplicateProduct
+Товар добавлен.
+Товар с кодом DUP уже существует.
+[       OK ] WarehouseTest.AddDuplicateProduct (0 ms)
+[----------] 1 test from WarehouseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"WarehouseTest.AddDuplicateProduct" end time: Jun 02 12:12 RTZ 2 (зима)
+"WarehouseTest.AddDuplicateProduct" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/33 Testing: WarehouseTest.EditExistingProduct
+8/33 Test: WarehouseTest.EditExistingProduct
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=WarehouseTest.EditExistingProduct" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"WarehouseTest.EditExistingProduct" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = WarehouseTest.EditExistingProduct
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WarehouseTest
+[ RUN      ] WarehouseTest.EditExistingProduct
+Товар добавлен.
+Товар изменён.
+[       OK ] WarehouseTest.EditExistingProduct (0 ms)
+[----------] 1 test from WarehouseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"WarehouseTest.EditExistingProduct" end time: Jun 02 12:12 RTZ 2 (зима)
+"WarehouseTest.EditExistingProduct" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/33 Testing: WarehouseTest.EditNonExistingProduct
+9/33 Test: WarehouseTest.EditNonExistingProduct
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=WarehouseTest.EditNonExistingProduct" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"WarehouseTest.EditNonExistingProduct" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = WarehouseTest.EditNonExistingProduct
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WarehouseTest
+[ RUN      ] WarehouseTest.EditNonExistingProduct
+Товар не найден.
+[       OK ] WarehouseTest.EditNonExistingProduct (0 ms)
+[----------] 1 test from WarehouseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"WarehouseTest.EditNonExistingProduct" end time: Jun 02 12:12 RTZ 2 (зима)
+"WarehouseTest.EditNonExistingProduct" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/33 Testing: WarehouseTest.RemoveProduct
+10/33 Test: WarehouseTest.RemoveProduct
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=WarehouseTest.RemoveProduct" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"WarehouseTest.RemoveProduct" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = WarehouseTest.RemoveProduct
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WarehouseTest
+[ RUN      ] WarehouseTest.RemoveProduct
+Товар добавлен.
+Товар удалён.
+[       OK ] WarehouseTest.RemoveProduct (0 ms)
+[----------] 1 test from WarehouseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"WarehouseTest.RemoveProduct" end time: Jun 02 12:12 RTZ 2 (зима)
+"WarehouseTest.RemoveProduct" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/33 Testing: WarehouseTest.RemoveNonExisting
+11/33 Test: WarehouseTest.RemoveNonExisting
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=WarehouseTest.RemoveNonExisting" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"WarehouseTest.RemoveNonExisting" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = WarehouseTest.RemoveNonExisting
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WarehouseTest
+[ RUN      ] WarehouseTest.RemoveNonExisting
+Товар не найден.
+[       OK ] WarehouseTest.RemoveNonExisting (0 ms)
+[----------] 1 test from WarehouseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"WarehouseTest.RemoveNonExisting" end time: Jun 02 12:12 RTZ 2 (зима)
+"WarehouseTest.RemoveNonExisting" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/33 Testing: WarehouseTest.IncomingPositive
+12/33 Test: WarehouseTest.IncomingPositive
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=WarehouseTest.IncomingPositive" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"WarehouseTest.IncomingPositive" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = WarehouseTest.IncomingPositive
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WarehouseTest
+[ RUN      ] WarehouseTest.IncomingPositive
+Товар добавлен.
+Приход оформлен. Новое количество: 5
+[       OK ] WarehouseTest.IncomingPositive (0 ms)
+[----------] 1 test from WarehouseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"WarehouseTest.IncomingPositive" end time: Jun 02 12:12 RTZ 2 (зима)
+"WarehouseTest.IncomingPositive" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/33 Testing: WarehouseTest.IncomingNegativeAmount
+13/33 Test: WarehouseTest.IncomingNegativeAmount
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=WarehouseTest.IncomingNegativeAmount" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"WarehouseTest.IncomingNegativeAmount" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = WarehouseTest.IncomingNegativeAmount
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WarehouseTest
+[ RUN      ] WarehouseTest.IncomingNegativeAmount
+Товар добавлен.
+Количество должно быть положительным.
+[       OK ] WarehouseTest.IncomingNegativeAmount (0 ms)
+[----------] 1 test from WarehouseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"WarehouseTest.IncomingNegativeAmount" end time: Jun 02 12:12 RTZ 2 (зима)
+"WarehouseTest.IncomingNegativeAmount" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/33 Testing: WarehouseTest.OutgoingSufficient
+14/33 Test: WarehouseTest.OutgoingSufficient
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=WarehouseTest.OutgoingSufficient" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"WarehouseTest.OutgoingSufficient" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = WarehouseTest.OutgoingSufficient
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WarehouseTest
+[ RUN      ] WarehouseTest.OutgoingSufficient
+Товар добавлен.
+Расход оформлен. Новое количество: 7
+[       OK ] WarehouseTest.OutgoingSufficient (0 ms)
+[----------] 1 test from WarehouseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"WarehouseTest.OutgoingSufficient" end time: Jun 02 12:12 RTZ 2 (зима)
+"WarehouseTest.OutgoingSufficient" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/33 Testing: WarehouseTest.OutgoingInsufficient
+15/33 Test: WarehouseTest.OutgoingInsufficient
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=WarehouseTest.OutgoingInsufficient" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"WarehouseTest.OutgoingInsufficient" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = WarehouseTest.OutgoingInsufficient
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from WarehouseTest
+[ RUN      ] WarehouseTest.OutgoingInsufficient
+Товар добавлен.
+Недостаточно товара на складе. Доступно: 2
+[       OK ] WarehouseTest.OutgoingInsufficient (0 ms)
+[----------] 1 test from WarehouseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"WarehouseTest.OutgoingInsufficient" end time: Jun 02 12:12 RTZ 2 (зима)
+"WarehouseTest.OutgoingInsufficient" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/33 Testing: FileManagerTest.SaveAndLoadEmpty
+16/33 Test: FileManagerTest.SaveAndLoadEmpty
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=FileManagerTest.SaveAndLoadEmpty" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"FileManagerTest.SaveAndLoadEmpty" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = FileManagerTest.SaveAndLoadEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FileManagerTest
+[ RUN      ] FileManagerTest.SaveAndLoadEmpty
+[       OK ] FileManagerTest.SaveAndLoadEmpty (5 ms)
+[----------] 1 test from FileManagerTest (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"FileManagerTest.SaveAndLoadEmpty" end time: Jun 02 12:12 RTZ 2 (зима)
+"FileManagerTest.SaveAndLoadEmpty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/33 Testing: FileManagerTest.SaveAndLoadOneProduct
+17/33 Test: FileManagerTest.SaveAndLoadOneProduct
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=FileManagerTest.SaveAndLoadOneProduct" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"FileManagerTest.SaveAndLoadOneProduct" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = FileManagerTest.SaveAndLoadOneProduct
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FileManagerTest
+[ RUN      ] FileManagerTest.SaveAndLoadOneProduct
+[       OK ] FileManagerTest.SaveAndLoadOneProduct (4 ms)
+[----------] 1 test from FileManagerTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"FileManagerTest.SaveAndLoadOneProduct" end time: Jun 02 12:12 RTZ 2 (зима)
+"FileManagerTest.SaveAndLoadOneProduct" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/33 Testing: FileManagerTest.LoadNonExistentFile
+18/33 Test: FileManagerTest.LoadNonExistentFile
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=FileManagerTest.LoadNonExistentFile" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"FileManagerTest.LoadNonExistentFile" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = FileManagerTest.LoadNonExistentFile
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FileManagerTest
+[ RUN      ] FileManagerTest.LoadNonExistentFile
+[       OK ] FileManagerTest.LoadNonExistentFile (0 ms)
+[----------] 1 test from FileManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"FileManagerTest.LoadNonExistentFile" end time: Jun 02 12:12 RTZ 2 (зима)
+"FileManagerTest.LoadNonExistentFile" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/33 Testing: FileManagerTest.SaveMultipleProducts
+19/33 Test: FileManagerTest.SaveMultipleProducts
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=FileManagerTest.SaveMultipleProducts" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"FileManagerTest.SaveMultipleProducts" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = FileManagerTest.SaveMultipleProducts
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FileManagerTest
+[ RUN      ] FileManagerTest.SaveMultipleProducts
+[       OK ] FileManagerTest.SaveMultipleProducts (4 ms)
+[----------] 1 test from FileManagerTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"FileManagerTest.SaveMultipleProducts" end time: Jun 02 12:12 RTZ 2 (зима)
+"FileManagerTest.SaveMultipleProducts" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/33 Testing: LoggerTest.InitiallyEmpty
+20/33 Test: LoggerTest.InitiallyEmpty
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=LoggerTest.InitiallyEmpty" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"LoggerTest.InitiallyEmpty" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = LoggerTest.InitiallyEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.InitiallyEmpty
+[       OK ] LoggerTest.InitiallyEmpty (0 ms)
+[----------] 1 test from LoggerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.InitiallyEmpty" end time: Jun 02 12:12 RTZ 2 (зима)
+"LoggerTest.InitiallyEmpty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/33 Testing: LoggerTest.AddSingleRecord
+21/33 Test: LoggerTest.AddSingleRecord
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=LoggerTest.AddSingleRecord" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"LoggerTest.AddSingleRecord" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = LoggerTest.AddSingleRecord
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.AddSingleRecord
+[       OK ] LoggerTest.AddSingleRecord (0 ms)
+[----------] 1 test from LoggerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.AddSingleRecord" end time: Jun 02 12:12 RTZ 2 (зима)
+"LoggerTest.AddSingleRecord" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/33 Testing: LoggerTest.AddMultipleRecords
+22/33 Test: LoggerTest.AddMultipleRecords
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=LoggerTest.AddMultipleRecords" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"LoggerTest.AddMultipleRecords" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = LoggerTest.AddMultipleRecords
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.AddMultipleRecords
+[       OK ] LoggerTest.AddMultipleRecords (0 ms)
+[----------] 1 test from LoggerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.AddMultipleRecords" end time: Jun 02 12:12 RTZ 2 (зима)
+"LoggerTest.AddMultipleRecords" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/33 Testing: LoggerTest.ClearRecords
+23/33 Test: LoggerTest.ClearRecords
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=LoggerTest.ClearRecords" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"LoggerTest.ClearRecords" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = LoggerTest.ClearRecords
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.ClearRecords
+[       OK ] LoggerTest.ClearRecords (0 ms)
+[----------] 1 test from LoggerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.ClearRecords" end time: Jun 02 12:12 RTZ 2 (зима)
+"LoggerTest.ClearRecords" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/33 Testing: LoggerTest.ShowRecordsDoesNotCrashWhenEmpty
+24/33 Test: LoggerTest.ShowRecordsDoesNotCrashWhenEmpty
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=LoggerTest.ShowRecordsDoesNotCrashWhenEmpty" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"LoggerTest.ShowRecordsDoesNotCrashWhenEmpty" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = LoggerTest.ShowRecordsDoesNotCrashWhenEmpty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.ShowRecordsDoesNotCrashWhenEmpty
+Журнал операций пуст
+[       OK ] LoggerTest.ShowRecordsDoesNotCrashWhenEmpty (0 ms)
+[----------] 1 test from LoggerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.ShowRecordsDoesNotCrashWhenEmpty" end time: Jun 02 12:12 RTZ 2 (зима)
+"LoggerTest.ShowRecordsDoesNotCrashWhenEmpty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/33 Testing: LoggerTest.ShowRecordsWithData
+25/33 Test: LoggerTest.ShowRecordsWithData
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=LoggerTest.ShowRecordsWithData" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"LoggerTest.ShowRecordsWithData" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = LoggerTest.ShowRecordsWithData
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.ShowRecordsWithData
+
+ЖУРНАЛ ОПЕРАЦИЙ
+1. Тест
+[       OK ] LoggerTest.ShowRecordsWithData (0 ms)
+[----------] 1 test from LoggerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.ShowRecordsWithData" end time: Jun 02 12:12 RTZ 2 (зима)
+"LoggerTest.ShowRecordsWithData" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/33 Testing: LoggerTest.AddEmptyString
+26/33 Test: LoggerTest.AddEmptyString
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=LoggerTest.AddEmptyString" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"LoggerTest.AddEmptyString" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = LoggerTest.AddEmptyString
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LoggerTest
+[ RUN      ] LoggerTest.AddEmptyString
+[       OK ] LoggerTest.AddEmptyString (0 ms)
+[----------] 1 test from LoggerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"LoggerTest.AddEmptyString" end time: Jun 02 12:12 RTZ 2 (зима)
+"LoggerTest.AddEmptyString" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/33 Testing: ProductTest.DefaultConstructor
+27/33 Test: ProductTest.DefaultConstructor
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=ProductTest.DefaultConstructor" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"ProductTest.DefaultConstructor" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProductTest.DefaultConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProductTest
+[ RUN      ] ProductTest.DefaultConstructor
+[       OK ] ProductTest.DefaultConstructor (0 ms)
+[----------] 1 test from ProductTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ProductTest.DefaultConstructor" end time: Jun 02 12:12 RTZ 2 (зима)
+"ProductTest.DefaultConstructor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/33 Testing: ProductTest.ParameterizedConstructor
+28/33 Test: ProductTest.ParameterizedConstructor
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=ProductTest.ParameterizedConstructor" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"ProductTest.ParameterizedConstructor" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProductTest.ParameterizedConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProductTest
+[ RUN      ] ProductTest.ParameterizedConstructor
+[       OK ] ProductTest.ParameterizedConstructor (0 ms)
+[----------] 1 test from ProductTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"ProductTest.ParameterizedConstructor" end time: Jun 02 12:12 RTZ 2 (зима)
+"ProductTest.ParameterizedConstructor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/33 Testing: ProductTest.EmptyCode
+29/33 Test: ProductTest.EmptyCode
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=ProductTest.EmptyCode" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"ProductTest.EmptyCode" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProductTest.EmptyCode
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProductTest
+[ RUN      ] ProductTest.EmptyCode
+[       OK ] ProductTest.EmptyCode (0 ms)
+[----------] 1 test from ProductTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ProductTest.EmptyCode" end time: Jun 02 12:12 RTZ 2 (зима)
+"ProductTest.EmptyCode" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/33 Testing: ProductTest.NegativeQuantity
+30/33 Test: ProductTest.NegativeQuantity
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=ProductTest.NegativeQuantity" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"ProductTest.NegativeQuantity" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProductTest.NegativeQuantity
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProductTest
+[ RUN      ] ProductTest.NegativeQuantity
+[       OK ] ProductTest.NegativeQuantity (0 ms)
+[----------] 1 test from ProductTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ProductTest.NegativeQuantity" end time: Jun 02 12:12 RTZ 2 (зима)
+"ProductTest.NegativeQuantity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/33 Testing: ProductTest.NegativePrice
+31/33 Test: ProductTest.NegativePrice
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=ProductTest.NegativePrice" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"ProductTest.NegativePrice" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProductTest.NegativePrice
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProductTest
+[ RUN      ] ProductTest.NegativePrice
+[       OK ] ProductTest.NegativePrice (0 ms)
+[----------] 1 test from ProductTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ProductTest.NegativePrice" end time: Jun 02 12:12 RTZ 2 (зима)
+"ProductTest.NegativePrice" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/33 Testing: ProductTest.VeryLongName
+32/33 Test: ProductTest.VeryLongName
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=ProductTest.VeryLongName" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"ProductTest.VeryLongName" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProductTest.VeryLongName
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProductTest
+[ RUN      ] ProductTest.VeryLongName
+[       OK ] ProductTest.VeryLongName (0 ms)
+[----------] 1 test from ProductTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"ProductTest.VeryLongName" end time: Jun 02 12:12 RTZ 2 (зима)
+"ProductTest.VeryLongName" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/33 Testing: ProductTest.ZeroQuantityAndPrice
+33/33 Test: ProductTest.ZeroQuantityAndPrice
+Command: "C:/Users/1/Desktop/study/corporates/warehouse/build/tests/warehouse_tests.exe" "--gtest_filter=ProductTest.ZeroQuantityAndPrice" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/1/Desktop/study/corporates/warehouse/build/tests
+"ProductTest.ZeroQuantityAndPrice" start time: Jun 02 12:12 RTZ 2 (зима)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProductTest.ZeroQuantityAndPrice
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProductTest
+[ RUN      ] ProductTest.ZeroQuantityAndPrice
+[       OK ] ProductTest.ZeroQuantityAndPrice (0 ms)
+[----------] 1 test from ProductTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"ProductTest.ZeroQuantityAndPrice" end time: Jun 02 12:12 RTZ 2 (зима)
+"ProductTest.ZeroQuantityAndPrice" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jun 02 12:12 RTZ 2 (зима)
